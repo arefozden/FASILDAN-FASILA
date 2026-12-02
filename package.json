@@ -5,9 +5,12 @@
   "scripts": {
     "build": "py scripts/build_site.py && pagefind --site dist",
     "preview": "py scripts/preview.py",
-    "check": "py scripts/check_release.py"
+    "check": "py scripts/check_release.py",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist --dotfiles"
   },
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "pagefind": "1.6.0"
   }
 }
