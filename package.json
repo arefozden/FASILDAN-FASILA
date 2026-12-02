@@ -1,0 +1,13 @@
+{
+  "name": "fasildan-fasila",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "py scripts/build_site.py && pagefind --site dist",
+    "preview": "py scripts/preview.py",
+    "check": "py scripts/check_release.py"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
+  }
+}
